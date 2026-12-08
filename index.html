@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f1">
+  <meta name="description" content="Explore Deva’s n8n automation portfolio. Try interactive demos for lead routing, quote follow-up, and CRM recovery. Discuss your own workflow with Deva.">
+  <meta property="og:title" content="Deva Studio — n8n workflow automation">
+  <meta property="og:description" content="Try three hands-on workflow demos and explore what Deva can automate for your team.">
+  <title>Deva Studio — n8n workflow automation</title>
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVHhe7Zoxa5RBEIbzSwQhKAQCgSCiEjgIHAgRURRFMSgGVMSAGBAVJYUgCGIhNmm0ShWLkEIQLEQQm1TaaGdlZWd/8hYDd+8k8Zvdme8+3S2eZvNyzD6Z3Wx2b+Lb79VByUzwQGlUATxQGlUAD5RGFcADpVEF8EBpVAE8UBqdEfDl18PBo2cnd+Txi9Mq70VnBKy/WxpMHti3I+cuH1V5LzojYPlBX01ceP7qvMp70RkBh44cVBMXPv+4q/JedELAxofratLCqQuHVd6TTgi4s3pcTVx4unZ2JLv2ZlFtksL7r7fVZ/+NTgg41ptSExc+fl8ZyXovlbEL2Px0U01EWDgzm5xtytgF3HuyoCYj8N9/S7YpIQJQDK9PAQee4WyvP60mI/CatiyVprgLQNFcnIDJtpG14C4Av30uUEALD2fREZwR8LPUrAV3AdiMuEABm1hqtn9iRmWEt9vLqo6muArAOuTiBKzfNrJWXAXg0MIFCjjsDGctS8WSteIqAMdWLlDAcTc1a1kqVtwE4BTGxQk4vbWRTcFNAP5l5QIF/KvbRjYFNwG4tOACBVx2pGYtSyUFFwHbP+8Ppqb3qwLBzOzkyOkvKpuKi4CX6xdVgcKNlflWsqm4CLh0bU4VKLzeutJKNpVsAWjD3doU48NtGpXNIVsAbmi4QOHqrV4r2RyyBaAYLlDAJFKzWOOcEbA3cB2pZAlAG2I35gIB2hS7eHQ2lywBlseMqGwuWQIsbWrJtvlIkiVgtzYF3KaW21xLNpdkAZbHjKisB8kCLG1qyUbc/O5FsgAUzje+Arep5TbXkvUgWUBTLI8ZuNvjjIA7Qf5sD8IFWFo66uZ3L8IFWB4+LFkvQgVYHjP+y6/IjKOlrYQKiHrM8CRMQORjhidhAiIfMzwJE+D9VZYowgT8K1QBPFAaVQAPlEYVwAOlUQXwQGlUATxQGn8ApcP+rVGhykoAAAAASUVORK5CYII=">
+  <style>@charset "UTF-8";
+:root{--paper:#f7f7f1;--ink:#24261e;--muted:#51564c;--rule:#d9dbcf;--purple:#6552bc;--lime:#d9f480;--mono:"IBM Plex Mono",Consolas,"Courier New",monospace;--sans:"DM Sans",Inter,"Segoe UI",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}button,input,textarea,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer;color:inherit}a{color:inherit;text-decoration:none}h1,h2,h3,p{margin:0}:focus-visible{outline:3px solid #966eec;outline-offset:4px}.skip{position:fixed;top:-100px;left:12px;padding:12px;background:var(--lime);z-index:10}.skip:focus{top:8px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{width:min(1280px,calc(100% - clamp(40px,9vw,146px)));margin-inline:auto}
+.site-header{border-bottom:1px solid var(--rule)}.bar{height:80px;display:flex;align-items:center;gap:45px}.brand{display:inline-flex;align-items:center;font-size:1.55rem;letter-spacing:-.08em;font-weight:800;line-height:1}.brand-light{font-weight:400}.brand-symbol{display:inline-flex;gap:2px;transform:skew(-23deg);align-items:center;margin-right:12px}.brand-symbol i{width:5px;height:18px;background:var(--ink);border-radius:1px}.brand-symbol i:nth-child(2){height:29px}.brand-symbol i:last-child{height:23px}.bar nav{margin-left:auto;display:flex;gap:32px}.bar nav a,.header-cta,.quiet-link{font-size:.94rem;font-weight:600}.bar nav a:hover,.footer>a:last-child:hover{color:var(--purple)}
+.button{border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;line-height:1.2;padding:15px 23px;border-radius:8px;font-weight:650;transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px)}.header-cta{padding:11px 18px;border-color:#a9ad9d}.header-cta:hover{background:#eaece0}.primary{background:var(--ink);color:white}.primary:hover{background:#414737}.hero{display:grid;grid-template-columns:.99fr 1.01fr;gap:clamp(34px,4.5vw,80px);align-items:center;padding-block:clamp(64px,6.4vw,98px) clamp(61px,6.5vw,100px)}.kicker,.type,.console-meta,.screen-label{font-family:var(--mono);font-size:.78rem;line-height:1.4;font-weight:500;letter-spacing:.09em}.kicker{display:flex;align-items:center;gap:10px;color:#494e42}.kicker-line{height:2px;width:22px;background:#8682b8;display:inline-block}h1,h2,h3{line-height:1.04;letter-spacing:-.061em}h1{font-size:clamp(3.35rem,6.25vw,6.4rem);font-weight:600;line-height:.99;margin:22px 0}h1 em,h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.08em}h1 em{color:var(--purple)}.intro{max-width:490px;color:var(--muted);font-size:clamp(1.05rem,1.24vw,1.2rem);line-height:1.58}.hero-actions,.contact-actions{margin-top:28px;display:flex;align-items:center;flex-wrap:wrap;gap:24px}.quiet-link,.case-link{padding:6px 0;background:none;border:0;border-bottom:1px solid #969b89;line-height:1.2}.quiet-link:hover,.case-link:hover{color:var(--purple);border-color:var(--purple)}
+.console{color:#f6f3ff;background:#21222e;border:1px solid #373847;border-radius:17px;overflow:hidden;box-shadow:0 18px 34px -26px #1a1a24,0 4px 9px -7px #101219}.console-head,.console-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}.console-head{height:48px;border-bottom:1px solid #ffffff17;background:#282836;padding:0 18px}.console-name{display:flex;align-items:center;gap:9px;font:500 .9rem var(--mono);letter-spacing:-.05em}.terminal-icon{display:grid;place-items:center;border:1px solid #777888;border-radius:4px;width:24px;height:20px;line-height:1;color:#d6d4e5}.console-meta{font-size:.75rem;letter-spacing:.05em;color:#c1bfd1}.console-drawing{width:100%;aspect-ratio:1.97;background:radial-gradient(ellipse at 48% 68%,#39324c,#232331 70%);overflow:hidden}canvas{display:block;width:100%;height:100%}.console-foot{padding:12px 17px 13px 20px;border-top:1px solid #ffffff1b;background:#292937;min-height:69px}.screen-label{display:block;color:#c6c0db;font-size:.75rem}.console-foot [role=status]{display:block;color:#e6e5ee;font-size:.95rem;line-height:1.35;margin-top:3px}.console-foot button{border:0;border-radius:6px;background:var(--lime);color:#252b18;font-weight:650;padding:9px 12px;display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.88rem}.console-foot button:disabled{opacity:.75;cursor:progress}.play-icon{border-top:4px solid transparent;border-bottom:4px solid transparent;border-left:7px solid currentColor}
+.section-head{border-top:1px solid var(--rule);padding-top:37px;display:flex;align-items:end;justify-content:space-between;gap:28px}.section-head h2,.approach h2,.contact h2{font-weight:580;font-size:clamp(2.8rem,4.4vw,4.4rem);margin-top:12px}.section-head h2 span,dialog h2 span{color:var(--purple)}.section-head>p{font-size:.97rem;line-height:1.45;color:var(--muted);margin-bottom:3px}.projects{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,30px)}.project{display:flex;flex-direction:column}.art{width:100%;aspect-ratio:1.9;border-radius:11px;border:1px solid #0000000b;display:grid;place-items:center;overflow:hidden;isolation:isolate;position:relative}.art:before{content:"";position:absolute;z-index:-1;pointer-events:none}.art-lead{background:radial-gradient(ellipse at 18% 5%,#e1d9ff,transparent 75%),#c7baee}.art-lead:before{inset:-50%;background:repeating-linear-gradient(90deg,transparent 0 21px,#ffffff40 21px 22px);transform:rotate(-26deg)}.art-quote{background:radial-gradient(circle at 28% 30%,#ffe8d3,transparent 75%),#f0c9a9}.art-quote:before{width:140%;aspect-ratio:1;background:repeating-radial-gradient(ellipse,transparent 0 14px,#b98d7040 15px 16px);left:20%;top:-14%}.art-recover{background:radial-gradient(circle at 20% 10%,#e8f1c5,transparent 80%),#c4d59e}.art-recover:before{inset:0;background-image:radial-gradient(#71825277 .8px,transparent 1px);background-size:10px 10px}.illustration{position:relative;display:block;width:clamp(150px,55%,225px);text-align:left;border-radius:9px;font:500 .82rem var(--sans);transition:transform .35s ease}.ticket-sheet,.quote-sheet{padding:12px 15px;background:#fbfaf7;color:#292b26;border:1px solid #625c682b;box-shadow:0 15px 20px -10px #4c416766}.ticket-sheet{transform:rotate(-6deg);box-shadow:4px 5px 0 #e5dff1,5px 6px 0 #a69abf,0 15px 20px -10px #4c416766}.paper-cap,.ticket-row,.quote-row,.calendar-status{display:flex;align-items:center;gap:7px}.paper-cap{font-weight:700}.paper-icon{font-size:.9rem;color:var(--purple)}.mock-rule{height:1px;background:#d3d2ca;display:block;margin:8px 0}.avatar{background:#dfd5f7;border-radius:50%;display:grid;width:29px;height:29px;place-items:center;font-size:.64rem}.ticket-row strong,.ticket-row small{display:block;line-height:1.25}.ticket-row small{font-size:.72rem;color:#586050}.mini-status,.calendar-status{display:inline-flex;align-items:center;gap:5px;background:#dfedc8;font-weight:600;font-size:.72rem;padding:3px 7px;border-radius:4px}.mini-status{margin-top:9px}.mini-status i{width:6px;height:6px;background:#68853f;border-radius:50%}.quote-sheet{transform:rotate(4deg);box-shadow:0 14px 28px -11px #7a55367a}.quote-sheet .paper-icon{color:#a56740}.quote-row{font-size:.76rem}.time-icon{width:12px;height:12px;border:1px solid #8f7761;border-radius:50%}.track-down{display:block;margin-left:5px;border-left:1px dashed #929782;height:8px}.calendar-status{background:#e6ebd5}.calendar-status i{font-style:normal}.incident-sheet{background:#242b27;border:1px solid #455046;box-shadow:0 15px 24px -12px #303a267a;color:#e7eee3;transform:rotate(-4deg);padding:11px 13px 13px;width:clamp(158px,63%,240px);font:400 .75rem var(--mono)}.incident-cap{display:flex;align-items:center;gap:4px;border-bottom:1px solid #dcf7d028;color:#bec7bc;padding-bottom:6px;margin-bottom:7px}.incident-cap i{width:5px;height:5px;border-radius:100%;background:#8b9990}.incident-cap span{margin-left:auto}.log-row{display:flex;align-items:center;gap:7px;margin-top:4px}.log-row b{min-width:23px;color:#ecc5a9}.good,.good b{color:#d2ec9b}.art:hover .illustration{transform:rotate(0) translateY(-3px)}.project-copy{padding-top:18px;display:flex;flex-direction:column;align-items:flex-start;flex:1}.type{color:#606654}.project h3{font-size:clamp(1.65rem,2.25vw,2.35rem);font-weight:600;margin:7px 0 10px}.project-copy>p:not(.type){color:var(--muted);margin-bottom:15px}.case-link{margin-top:auto;font-size:.9rem;font-weight:650}.work{padding-bottom:clamp(60px,6.5vw,100px)}
+.approach{background:#ecede5;border-block:1px solid var(--rule);padding-block:clamp(50px,6.2vw,88px)}.approach-grid{display:grid;grid-template-columns:1fr 1.12fr;gap:7%}.approach h2 em{color:#59634f}.steps>div{display:flex;gap:19px;align-items:start;padding:20px 0;border-top:1px solid #c5c9bb}.step-icon{flex:0 0 37px;height:37px;border:1px solid #a8b09d;display:grid;place-items:center;border-radius:10px;font:1.5rem var(--mono)}.steps h3,.scope h3{font-size:1.28rem;font-weight:650;letter-spacing:-.036em;margin:1px 0 6px}.steps p,.contact-text>p:not(.kicker){color:var(--muted);max-width:510px}.contact{padding-block:clamp(44px,5.5vw,85px)}.contact-panel{background:var(--lime);overflow:hidden;isolation:isolate;position:relative;padding:clamp(28px,4.5vw,65px);border-radius:16px}.contact-text{position:relative;z-index:1;width:70%}.contact h2{margin-bottom:16px}.contact-actions>a,.direct-email a{font-size:.93rem;text-decoration:underline;text-underline-offset:4px}.contact-motif{position:absolute;right:0;top:0;bottom:0;width:33%;overflow:hidden;opacity:.75}.contact-motif i{position:absolute;top:50%;left:45%;width:270px;height:270px;border:1px solid #6c883a;border-radius:48px;transform:translate(-50%,-50%) rotate(-35deg) skewY(5deg)}.contact-motif i:nth-child(2){margin:16px 0 0 20px}.contact-motif i:nth-child(3){margin:32px 0 0 40px}.contact-motif i:nth-child(4){margin:48px 0 0 60px}.contact-motif i:nth-child(5){margin:64px 0 0 80px}.footer{border-top:1px solid var(--rule);display:flex;align-items:center;gap:20px;padding-block:26px}.footer>span,.footer>a:last-child{font-size:.87rem;color:var(--muted)}.footer>a:last-child{margin-left:auto}
+dialog{border:1px solid #d0d2c4;background:var(--paper);color:var(--ink);border-radius:17px;padding:0;width:min(590px,calc(100% - 24px));max-height:90dvh;box-shadow:0 30px 90px #17192240}dialog::backdrop{background:#151720aa;backdrop-filter:blur(4px)}dialog[open]{animation:enter .22s ease both}body:has(dialog[open]){overflow:hidden}.dialog-inner{padding:clamp(23px,4vw,39px);position:relative}.close{position:absolute;top:13px;right:13px;border:1px solid var(--rule);border-radius:50%;background:transparent;width:36px;height:36px;font-size:1.5rem;line-height:1}.close:hover{background:#e4e5dc}dialog h2{margin:13px 20px 12px 0;font-size:clamp(2.25rem,6vw,3.5rem);font-weight:600}.dialog-intro,.scope p{color:var(--muted)}.demo-board{background:#292936;color:#eeedf6;border-radius:10px;margin:20px 0;padding:clamp(16px,3vw,24px)}.demo-board h3{font-size:1.38rem;margin:9px 0 5px;letter-spacing:-.035em}.demo-board>p:not(.screen-label){color:#d7d5e1}.demo-board dl{display:grid;grid-template-columns:1fr 1.2fr;border-top:1px solid #555460;margin:14px 0}.demo-board dt,.demo-board dd{border-bottom:1px solid #555460;margin:0;padding:6px 0;font-size:.91rem}.demo-board dt{color:#c4c2d1}.demo-board dd{text-align:right;font-weight:600}.demo-actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.demo-board button{background:var(--lime);color:#252b1c;border:1px solid transparent;border-radius:5px;padding:7px 10px;font-size:.91rem;font-weight:600}.demo-board button.secondary{background:transparent;border-color:#777581;color:#e5e4ed}.scope{margin-bottom:21px}form{margin:18px 0}form label{display:block;font-size:.92rem;font-weight:600;margin:12px 0 5px}form input,form select,form textarea{display:block;width:100%;padding:10px;border:1px solid #aeb2a3;border-radius:6px;background:white;color:var(--ink);font-size:1rem}form select{appearance:none;padding-right:32px;background-image:linear-gradient(45deg,transparent 50%,#48523f 50%),linear-gradient(135deg,#48523f 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-repeat:no-repeat}form textarea{resize:vertical}form .demo-actions{margin-top:17px;gap:15px}#brief-status,.direct-email{font-size:.9rem;color:var(--muted);margin-top:14px}.direct-email{border-top:1px solid var(--rule);padding-top:12px}.direct-email a{overflow-wrap:anywhere}[hidden]{display:none!important}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.hero-copy,.console{animation:enter .56s ease-out backwards}.console{animation-delay:.1s}
+@media(max-width:970px){.hero{gap:24px}.console-head,.console-foot{padding-inline:13px}.console-foot [role=status]{font-size:.85rem}.art{aspect-ratio:1.65}.bar{gap:26px}.hero-actions{gap:15px}}
+@media(max-width:760px){.bar{height:66px;gap:18px}.bar nav{gap:15px}.hero{grid-template-columns:1fr;gap:32px;padding-block:43px 38px}h1{font-size:clamp(3.65rem,10.9vw,5.2rem);margin:17px 0}.console{max-width:630px;width:100%}.hero-actions{margin-top:21px}.projects{grid-template-columns:1fr;gap:26px}.project{display:grid;grid-template-columns:.94fr 1fr;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--rule)}.art{aspect-ratio:1.5}.project-copy{padding-top:3px}.project h3{font-size:1.85rem}.section-head{padding-top:27px}.approach-grid{grid-template-columns:1fr;gap:25px}.approach h2 br{display:none}.contact-text{width:88%}.contact-motif{opacity:.26;width:24%}.footer>span{display:none}}
+@media(max-width:520px){.wrap{width:calc(100% - 36px)}.bar{gap:14px}.bar nav a{font-size:.85rem}.bar nav a[href="#approach"]{display:none}.brand{font-size:1.34rem}.brand-symbol{transform:skew(-23deg) scale(.88);margin-right:7px}.header-cta{padding:9px 12px;font-size:.85rem}.intro{font-size:1.04rem}.hero{padding-block:37px 32px;gap:27px}.console-head{height:40px}.console-name{font-size:.81rem}.console-drawing{aspect-ratio:1.85}.console-foot{min-height:62px}.console-meta{font-size:.69rem}.section-head{display:block}.section-head>p{margin-top:12px}.section-head>p br{display:none}.projects{margin-top:21px}.project{display:flex;gap:0}.art{aspect-ratio:1.95}.project-copy{padding-top:17px}.project h3{font-size:2rem}.contact-text{width:100%}.contact-motif{display:none}.contact-panel{padding:26px 20px}.contact-actions{gap:15px}.section-head h2,.approach h2,.contact h2{font-size:2.75rem}.steps>div{gap:12px}.approach h2 br{display:initial}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}</style>
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Deva Studio home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>deva<span class="brand-light">studio</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#approach">Approach</a></nav>
+      <a class="button header-cta" href="#contact">Get in touch</a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="top" class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="kicker-line"></span>INDEPENDENT n8n SPECIALIST</p>
+        <h1 id="hero-title">Less busywork.<br>More <em>flow.</em></h1>
+        <p class="intro">I’m Deva. I build n8n automations that get leads to the right person, keep quotes moving, and help teams recover when a system fails.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore projects</a><a class="quiet-link" href="#contact">Work with me</a></div>
+      </div>
+      <div class="console" id="console" role="group" aria-label="Interactive lead routing preview">
+        <div class="console-head"><span class="console-name"><span class="terminal-icon" aria-hidden="true">›_</span> Workflow console</span><span class="console-meta">BROWSER DEMO</span></div>
+        <div class="console-drawing"><canvas id="network" aria-label="A website inquiry passes through an n8n router to Sales, Support, or Intake review."></canvas></div>
+        <div class="console-foot"><div><span class="screen-label">LEAD DESK</span><span id="console-status" role="status">Try a sample pricing inquiry.</span></div><button type="button" id="run-demo"><span class="play-icon" aria-hidden="true"></span><span class="run-label">Run demo</span></button></div>
+      </div>
+    </section>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-head"><div><p class="kicker"><span class="kicker-line"></span>PROJECT PORTFOLIO</p><h2 id="work-title">Selected work<span>.</span></h2></div><p>Three working n8n builds. <br>Explore the decisions inside each one.</p></div>
+      <div class="projects">
+        <article class="project">
+          <button class="art art-lead" type="button" data-project="lead" aria-label="Explore Lead Desk">
+            <span class="ticket-sheet illustration" aria-hidden="true"><span class="paper-cap"><b class="paper-icon">▦</b> Lead intake</span><span class="mock-rule"></span><span class="ticket-row"><b class="avatar">MR</b><span><strong>Maya Rao</strong><small>Orbit Studio</small></span></span><span class="mini-status"><i></i>Assigned to Sales</span></span>
+          </button>
+          <div class="project-copy"><p class="type">LEAD OPERATIONS</p><h3>Lead Desk</h3><p>Turn a website inquiry into one owned HubSpot ticket and a Slack handoff, even when the form is submitted twice.</p><button type="button" class="case-link" data-project="lead">Explore workflow</button></div>
+        </article>
+        <article class="project">
+          <button class="art art-quote" type="button" data-project="quote" aria-label="Explore Quote Desk">
+            <span class="quote-sheet illustration" aria-hidden="true"><span class="paper-cap"><b class="paper-icon">▤</b> Quote follow-up</span><span class="mock-rule"></span><span class="quote-row"><i class="time-icon"></i><span>Reminder queued</span></span><span class="track-down"></span><span class="calendar-status"><i>✓</i>Call booked</span></span>
+          </button>
+          <div class="project-copy"><p class="type">SALES FOLLOW-UP</p><h3>Quote Desk</h3><p>Queue a reminder for an unanswered quote. Cancel it as soon as the customer replies or books a call.</p><button type="button" class="case-link" data-project="quote">Explore workflow</button></div>
+        </article>
+        <article class="project">
+          <button class="art art-recover" type="button" data-project="recover" aria-label="Explore Recovery Desk">
+            <span class="incident-sheet illustration" aria-hidden="true"><span class="incident-cap"><i></i><i></i><i></i><span>event.log</span></span><span class="log-row"><b>503</b> CRM unavailable</span><span class="log-row"><b>↻</b> Replay queued</span><span class="log-row good"><b>✓</b> Update recovered</span></span>
+          </button>
+          <div class="project-copy"><p class="type">CRM RELIABILITY</p><h3>Recovery Desk</h3><p>Inspect a failed CRM update, restore the connection, and replay the original event with a single operations alert.</p><button type="button" class="case-link" data-project="recover">Explore workflow</button></div>
+        </article>
+      </div>
+    </section>
+    <section class="approach" id="approach" aria-labelledby="approach-title"><div class="wrap approach-grid">
+      <div><p class="kicker"><span class="kicker-line"></span>MY APPROACH</p><h2 id="approach-title">How I build<br>a <em>workflow.</em></h2></div>
+      <div class="steps">
+        <div><span class="step-icon" aria-hidden="true">⌖</span><div><h3>Find the handoff</h3><p>We trace one real task from start to finish. Who sends it, who owns it, and where does it get stuck?</p></div></div>
+        <div><span class="step-icon" aria-hidden="true">⑂</span><div><h3>Build the decision</h3><p>I turn that handoff into an n8n workflow with clear rules for routing, review, and exceptions.</p></div></div>
+        <div><span class="step-icon" aria-hidden="true">↺</span><div><h3>Test the awkward cases</h3><p>We replay a duplicate, a late reply, or a service failure so your team can see exactly what happens next.</p></div></div>
+      </div>
+    </div></section>
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-panel">
+      <div class="contact-text"><p class="kicker"><span class="kicker-line"></span>WORK WITH DEVA</p><h2 id="contact-title">What’s slowing<br>your team <em>down?</em></h2><p>Tell me which task you repeat, which tools you use, and what you’d like to happen instead.</p>
+        <div class="contact-actions"><button class="button primary" type="button" id="start-project">Start a project</button><a href="mailto:venkateshv57900@gmail.com">venkateshv57900@gmail.com</a></div></div><div class="contact-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top" aria-label="Deva Studio home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>deva<span class="brand-light">studio</span></a><span>Independent n8n workflow automation</span><a href="#top">Back to top</a></footer>
+  <dialog id="project-dialog" aria-labelledby="detail-name"><div class="dialog-inner"><button class="close" type="button" aria-label="Close workflow">×</button><p class="kicker" id="detail-type"></p><h2 id="detail-name"></h2><p id="detail-intro" class="dialog-intro"></p><div class="demo-board"><p class="screen-label">INTERACTIVE WALKTHROUGH</p><h3 id="demo-title"></h3><p id="demo-context"></p><dl id="receipt"></dl><div id="demo-actions" class="demo-actions"></div><p class="sr-only" id="demo-live" aria-live="polite"></p></div><div class="scope"><h3>Inside the n8n build</h3><p id="detail-scope"></p></div><button class="button primary" type="button" id="similar">Discuss a similar workflow</button></div></dialog>
+  <dialog id="brief-dialog" aria-labelledby="brief-title"><div class="dialog-inner"><button class="close" type="button" aria-label="Close inquiry">×</button><p class="kicker">PROJECT INQUIRY</p><h2 id="brief-title">Start a project<span>.</span></h2><p class="dialog-intro">Give me a little context. You’ll review the draft in your email app before sending it.</p><form id="brief-form"><label for="brief-name">Your name</label><input id="brief-name" name="name" autocomplete="name" required maxlength="80"><label for="brief-topic">What can I help with?</label><select id="brief-topic" name="topic"><option>Custom n8n workflow</option><option>Lead routing</option><option>Quote follow-up</option><option>CRM recovery</option></select><label for="brief-message">What would you like to automate?</label><textarea id="brief-message" name="message" rows="4" required maxlength="1200" placeholder="We receive inquiries through… and currently someone has to…"></textarea><div class="demo-actions"><button type="submit" class="button primary">Open email draft</button><button type="button" id="copy-brief" class="quiet-link">Copy brief</button></div><p id="brief-status" role="status"></p><textarea id="manual-copy" aria-label="Project brief ready to copy" readonly hidden></textarea></form><div class="direct-email">Email Deva directly <a href="mailto:venkateshv57900@gmail.com">venkateshv57900@gmail.com</a></div></div></dialog>
+<script>(() => {
+  "use strict";
+  const canvas = document.getElementById("network");
+  const ctx = canvas.getContext("2d");
+  const button = document.getElementById("run-demo");
+  const status = document.getElementById("console-status");
+  const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const W = 580, H = 292;
+  const input = [[87,143],[145,174],[201,144],[269,180]];
+  const routes = [
+    [[269,180],[384,118],[384,100],[444,68]],
+    [[269,180],[366,128],[438,166],[487,139]],
+    [[269,180],[348,222],[376,207],[423,231]]
+  ];
+  const tiles = [
+    {x:87,y:143,size:35,lift:12,label:"Inquiry",icon:"form",top:"#dedced",edge:"#a3a0bc",base:"#6d6c82"},
+    {x:269,y:180,size:63,lift:27,label:"n8n router",icon:"route",top:"#c5b3ff",edge:"#987bd8",base:"#68569b"},
+    {x:444,y:68,size:35,lift:12,label:"Sales",icon:"flag",top:"#dcf499",edge:"#afc979",base:"#71844e"},
+    {x:487,y:139,size:32,lift:10,label:"Support",icon:"chat",top:"#a7a8bd",edge:"#77798f",base:"#4c5064"},
+    {x:423,y:231,size:32,lift:10,label:"Intake review",icon:"review",top:"#a7a8bd",edge:"#77798f",base:"#4c5064"}
+  ];
+  let frame = 0, start = null, lastPhase = -1, done = false, visible = true;
+  const initial = performance.now();
+  function line(points, color, width = 1) {
+    ctx.beginPath();
+    points.forEach(([x,y],index) => index ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+    ctx.lineWidth = width; ctx.strokeStyle = color; ctx.stroke();
+  }
+  function polygon(points, fill, stroke) {
+    ctx.beginPath();
+    // Rounded corners soften the machined edges of the tiles.
+    for (let i = 0; i < points.length; i++) {
+      const [x,y] = points[i], a = points[(i + points.length - 1) % points.length], b = points[(i + 1) % points.length];
+      const first = [x+(a[0]-x)*.095,y+(a[1]-y)*.095];
+      const end = [x+(b[0]-x)*.095,y+(b[1]-y)*.095];
+      if (i === 0) ctx.moveTo(...first); else ctx.lineTo(...first);
+      ctx.quadraticCurveTo(x,y,...end);
+    }
+    ctx.closePath(); ctx.fillStyle = fill; ctx.fill();
+    if(stroke) {ctx.lineWidth = 1;ctx.strokeStyle = stroke;ctx.stroke();}
+  }
+  function trace(points, progress) {
+    const distances = points.slice(1).map(([x,y],i) => Math.hypot(x-points[i][0],y-points[i][1]));
+    let left = progress * distances.reduce((a,b) => a+b,0);
+    for (let i=0;i<distances.length;i++) {
+      if (left <= distances[i] || i === distances.length-1) {
+        const t = Math.min(1,Math.max(0,left/distances[i]));
+        return points[i].map((n,j) => n+(points[i+1][j]-n)*t);
+      }
+      left -= distances[i];
+    }
+  }
+  function packet(points,t,color) {
+    const [x,y] = trace(points,t);
+    ctx.save(); ctx.shadowBlur=11;ctx.shadowColor=color;ctx.fillStyle=color;
+    ctx.beginPath();ctx.arc(x,y,3.2,0,Math.PI*2);ctx.fill();ctx.restore();
+  }
+  function ring(x,y,r) {ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle="#c6b2fa";ctx.fill();ctx.stroke();}
+  function glyph(icon) {
+    ctx.lineWidth=2;ctx.strokeStyle="#343341";ctx.lineJoin="round";ctx.lineCap="round";
+    if (icon === "route") {
+      const ink="#453363";
+      line([[-19,0],[-6,0],[3,-12],[18,-12]],ink,3);
+      line([[-6,0],[4,11],[18,11]],ink,3);
+      ctx.lineWidth=3;ctx.strokeStyle=ink;
+      [[-22,0],[21,-12],[21,11]].forEach(([x,y]) => ring(x,y,4));
+    } else if (icon === "form") {
+      ctx.strokeRect(-11,-10,22,20);line([[-7,-5],[6,-5]],"#454455",2);line([[-7,1],[2,1]],"#454455",2);
+    } else if (icon === "flag") {
+      line([[-7,10],[-7,-10],[9,-9],[5,-3],[9,1],[-7,1]],"#4e5c38",2.2);
+    } else if (icon === "chat") {
+      line([[-10,-7],[10,-7],[10,5],[0,5],[-6,11],[-6,5],[-10,5],[-10,-7]],"#454455",2);
+    } else {
+      line([[-9,-6],[8,-6]],"#454455",2);line([[-9,0],[5,0]],"#454455",2);line([[-9,6],[2,6]],"#454455",2);
+    }
+  }
+  function drawTile(tile, liftOffset) {
+    const {x,y,size:s,lift,label,icon,top,base,edge}=tile;
+    const dy=s*.53, height=lift+liftOffset;
+    const corners=(z) => [[x-s,y-z],[x,y-dy-z],[x+s,y-z],[x,y+dy-z]];
+    ctx.save();ctx.shadowBlur=15;ctx.shadowColor="#10111dad";ctx.shadowOffsetY=10;
+    polygon(corners(-5),"#1c1c29");ctx.restore();
+    polygon(corners(-3),base);
+    const face=ctx.createLinearGradient(x-s,y,x+s,y);
+    face.addColorStop(0,edge);face.addColorStop(.5,base);face.addColorStop(1,edge);
+    for(let z=0;z<=height;z+=1.3) polygon(corners(z),face);
+    const glaze=ctx.createLinearGradient(x-s,y-height-dy,x+s,y-height+dy);
+    glaze.addColorStop(0,"#f3f2fb");glaze.addColorStop(.33,top);glaze.addColorStop(1,edge);
+    polygon(corners(height),glaze,"#f5efffb0");
+    if(icon==="route"){
+      line([[x-s+5,y+3],[x,y+dy],[x+s-5,y+3]],"#ccb3ff",1.6);
+      line([[x-s+8,y-5],[x,y+dy-8],[x+s-8,y-5]],"#bca3ef",1);
+    }
+    ctx.save();ctx.translate(x,y-height-1);ctx.transform(.91,.45,-.78,.46,0,0);glyph(icon);ctx.restore();
+    ctx.fillStyle=icon==="route"?"#e4dafa":(icon==="flag"?"#e1efb6":"#d1cfdc");
+    ctx.font=(icon==="route"?"600 ":"500 ")+"15px Consolas, monospace";ctx.textAlign="center";ctx.fillText(label,x,y+dy+20);
+  }
+  function updateSize() {
+    const {width,height}=canvas.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+    canvas.width=Math.max(1,Math.round(width*dpr));canvas.height=Math.max(1,Math.round(height*dpr));schedule();
+  }
+  function schedule() { if (!frame && visible) frame=requestAnimationFrame(draw); }
+  function draw(now) {
+    frame=0; const sx=canvas.width/W,sy=canvas.height/H;
+    ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);ctx.lineJoin="round";ctx.lineCap="round";
+    for(let i=-580;i<1100;i+=36){
+      line([[i,-20],[i+640,320]],"#b0a2d20d");line([[i,-20],[i-640,320]],"#b0a2d20d");
+    }
+    const glow=ctx.createRadialGradient(269,172,6,269,172,157);
+    glow.addColorStop(0,"#ac76ff39");glow.addColorStop(1,"#ac76ff00");ctx.fillStyle=glow;ctx.fillRect(90,5,360,280);
+    [input,...routes].forEach((p,i) => {
+      line(p,"#10121b",5);line(p,i<2?"#9f92bf":"#737486",1.7);
+    });
+    const t=start===null?0:Math.min(1,(now-start)/2200);
+    if(start!==null) {
+      const phase=t<.42?0:t<.8?1:2;
+      if(phase!==lastPhase){status.textContent=["Reading the inquiry…","Routing pricing to Sales…","One ticket. One owner alert."][phase];lastPhase=phase;}
+      if(!media.matches) packet(t<.46?input:routes[0],t<.46?t/.46:(t-.46)/.54,"#e4ff99");
+      if(t===1){start=null;done=true;button.disabled=false;button.querySelector(".run-label").textContent="Replay";}
+    } else if(!done && !media.matches && now-initial<3600){
+      packet(input,((now-initial)%1800)/1800,"#cbb1ff");
+    }
+    tiles.forEach(tile=>drawTile(tile,tile.icon==="route" && !media.matches?Math.sin(t*Math.PI)*4:0));
+    if(start!==null || (!media.matches && !done && now-initial<3600)) schedule();
+  }
+  button.addEventListener("click",()=>{done=false;start=performance.now()-(media.matches?2200:0);lastPhase=-1;button.disabled=true;schedule();});
+  new ResizeObserver(updateSize).observe(canvas.parentElement);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)schedule();else {cancelAnimationFrame(frame);frame=0;}}).observe(canvas);
+  media.addEventListener("change",schedule);updateSize();
+})();</script>
+<script>(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const projects = {
+    lead: {
+      name: "Lead Desk", type: "LEAD OPERATIONS", topic: "Lead routing",
+      intro: "A pricing request should reach Sales once, even if a visitor submits it twice. Try Maya’s inquiry, then send the same request again.",
+      scope: "The rehearsal uses a sample ticket ledger. The connected workflow uses a unique HubSpot ticket property to catch duplicates, assigns the owner, and sends a Slack handoff. A person reviews the reply draft.",
+      states: {
+        start: ["A pricing inquiry arrives", "Maya at Orbit Studio asks for a demo and pricing for a 12-person team.", {"Ticket":"Awaiting intake","Owner alerts":"0"}, [["Route inquiry","routed"]]],
+        routed: ["Sales owns the inquiry", "The pricing request creates a ticket with a reply draft and one owner alert.", {"Ticket":"LD-101 · Open","Owner":"Sales","Owner alerts":"1"}, [["Resubmit same inquiry","duplicate"],["Try an unclear inquiry","review"]]],
+        duplicate: ["Repeat submission recognized", "The matching fingerprint returns the existing ticket and suppresses another alert.", {"Ticket":"LD-101 · Existing","New tickets":"0","Total owner alerts":"1"}, [["Try an unclear inquiry","review"],["Start over","start"]]],
+        review: ["Intake review takes over", "Eli asks for direction without a specific request. The review owner gets a draft asking for clarification.", {"Owner":"Intake review","Draft":"Clarification requested"}, [["Start over","start"]]]
+      }
+    },
+    quote: {
+      name: "Quote Desk", type: "SALES FOLLOW-UP", topic: "Quote follow-up",
+      intro: "Orbit Studio’s quote has been unanswered for 49 hours. A follow-up is pending. Choose how the customer responds and watch the queue change.",
+      scope: "An n8n timer checks the quote ledger each minute. The normal threshold is 48 hours. Replies and demo bookings cancel the matching follow-up and preserve the record. Booking slots and follow-up drafts stay inside the demo.",
+      states: {
+        start: ["A follow-up is pending", "An unanswered quote has passed the 48-hour threshold.", {"Quote":"Awaiting response","Follow-up":"Pending review"}, [["Choose a call time","choose"],["Record a reply","replied"]]],
+        choose: ["Choose a demo slot", "Select a sample time in India Standard Time to confirm the booking.", {"Booking":"Awaiting selection","Follow-up":"Pending review"}, [["10:00 AM IST","morning"],["3:00 PM IST","afternoon"],["Back","start"]]],
+        morning: ["Booking cancels the reminder", "The quote now has a booking reference and the queued follow-up is canceled.", {"Demo slot":"10:00 AM IST","Follow-up":"Canceled"}, [["Reset quote","start"]]],
+        afternoon: ["Booking cancels the reminder", "The quote now has a booking reference and the queued follow-up is canceled.", {"Demo slot":"3:00 PM IST","Follow-up":"Canceled"}, [["Reset quote","start"]]],
+        replied: ["Reply closes the sequence", "The reply is captured against the quote. The pending reminder is canceled.", {"Quote":"Customer replied","Follow-up":"Canceled"}, [["Reset quote","start"]]]
+      }
+    },
+    recover: {
+      name: "Recovery Desk", type: "CRM RELIABILITY", topic: "CRM recovery",
+      intro: "A CRM outage interrupts a deal update. Follow one event from its initial failure to recovery and keep an eye on the alert count.",
+      scope: "The original payload, failure cause, and attempt history are saved in n8n Data Tables. Only the initial failure writes an operations notification. Both the CRM and the operations inbox are simulated in this build.",
+      states: {
+        start: ["A CRM update is ready", "Simulate a service outage to see what the operator can recover.", {"Update":"Ready to run","Operations alerts":"0"}, [["Simulate outage","failed"]]],
+        failed: ["The update is in the queue", "The first attempt returned CRM_503. The operator can inspect the saved event and restore the connection.", {"Connection":"Offline","Attempts":"1","Operations alerts":"1"}, [["Restore connection","restored"]]],
+        restored: ["Ready to replay", "The connection is online. The original event is still queued for the operator’s review.", {"Connection":"Online","Update":"Pending replay","Operations alerts":"1"}, [["Replay original event","recovered"]]],
+        recovered: ["Deal update recovered", "The saved event applied the deal stage. The initial alert is the only operations notification.", {"Update":"Resolved","Attempts":"2","Operations alerts":"1"}, [["Replay again","saved"],["Start over","start"]]],
+        saved: ["Saved outcome returned", "The workflow reads the recovered record. The attempt and alert counts stay at their recorded values.", {"Update":"Already resolved","Attempts":"2","Operations alerts":"1"}, [["Start over","start"]]]
+      }
+    }
+  };
+  const projectDialog = $("project-dialog"), briefDialog = $("brief-dialog");
+  let currentProject;
+  function showState(key, moveFocus = true) {
+    const state = currentProject.states[key];
+    const [title, context, receipt, actions] = state;
+    $("demo-title").textContent = title; $("demo-context").textContent = context;
+    $("receipt").replaceChildren();
+    Object.entries(receipt).forEach(([label, value]) => {
+      const term = document.createElement("dt"), data = document.createElement("dd");
+      term.textContent = label; data.textContent = value; $("receipt").append(term,data);
+    });
+    $("demo-actions").replaceChildren();
+    actions.forEach(([label, target], index) => {
+      const button = document.createElement("button"); button.type = "button"; button.textContent = label;
+      if (index) button.classList.add("secondary");
+      button.addEventListener("click", () => showState(target)); $("demo-actions").append(button);
+    });
+    if (moveFocus) {
+      $("demo-title").tabIndex = -1; $("demo-title").focus({preventScroll:true});
+      $("demo-live").textContent = title + ". " + context;
+    } else { $("demo-live").textContent = ""; }
+  }
+  document.querySelectorAll("[data-project]").forEach(opener => {
+    opener.addEventListener("click", () => {
+      currentProject = projects[opener.dataset.project];
+      $("detail-type").textContent = currentProject.type; $("detail-name").textContent = currentProject.name;
+      $("detail-intro").textContent = currentProject.intro; $("detail-scope").textContent = currentProject.scope;
+      showState("start",false); projectDialog.showModal();projectDialog.scrollTop=0;
+    });
+  });
+  [projectDialog, briefDialog].forEach(dialog => {
+    dialog.querySelector(".close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click",event => {
+      if (event.target !== dialog) return;
+      const rect=dialog.getBoundingClientRect();
+      if(event.clientX<rect.left || event.clientX>rect.right || event.clientY<rect.top || event.clientY>rect.bottom) dialog.close();
+    });
+  });
+  function openBrief(topic) {
+    $("brief-topic").value=topic; $("brief-status").textContent="";
+    $("manual-copy").hidden=true; briefDialog.showModal();briefDialog.scrollTop=0;
+  }
+  $("start-project").addEventListener("click", () => openBrief("Custom n8n workflow"));
+  $("similar").addEventListener("click", () => {projectDialog.close();openBrief(currentProject.topic);});
+  const form = $("brief-form");
+  const email = "venkateshv57900@gmail.com";
+  function brief() {
+    const name=$("brief-name").value.trim(), topic=$("brief-topic").value, note=$("brief-message").value.trim();
+    return {subject:topic+" project inquiry from "+name, body:["Hi Deva,","","I’m "+name+" and I’d like help with "+topic.toLowerCase()+".","",note,"","Thanks,",name].join("\n")};
+  }
+  function validate() {
+    for(const id of ["brief-name","brief-message"]){
+      const field=$(id); field.setCustomValidity(field.value.trim()?"":"Please complete this field.");
+    }
+    return form.reportValidity();
+  }
+  form.addEventListener("input", e => { if(e.target.setCustomValidity)e.target.setCustomValidity("");$("brief-status").textContent="";$("manual-copy").hidden=true; });
+  form.addEventListener("submit",event => {
+    event.preventDefault();if(!validate())return;
+    const {subject,body}=brief();
+    $("brief-status").textContent="Review and send the draft in your email app. If it didn’t open, use Copy brief and email Deva directly.";
+    window.location.href="mailto:"+email+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  });
+  $("copy-brief").addEventListener("click",async () => {
+    if(!validate())return;
+    const {subject,body}=brief(),text="To: "+email+"\nSubject: "+subject+"\n\n"+body;
+    try {await navigator.clipboard.writeText(text);$("brief-status").textContent="Brief copied. Paste it into an email to Deva.";}
+    catch {const field=$("manual-copy");field.hidden=false;field.value=text;field.focus();field.select();$("brief-status").textContent="Your brief is selected. Copy it and paste it into an email to Deva.";}
+  });
+})();</script>
+</body>
+</html>
